@@ -1,0 +1,148 @@
+{
+  "schemaVersion": "resource-catalog.candidate.v2",
+  "catalogRole": "公开启动版资源目录",
+  "formalSelectionEntry": [
+    "RESOURCE_CATALOG.json"
+  ],
+  "entries": [
+    {
+      "schemaVersion": "resource-catalog.candidate.v2",
+      "id": "page-template:startup",
+      "family": "page-templates",
+      "legacyStatus": null,
+      "machineSelection": "candidate",
+      "integrationStage": "A",
+      "selectionNotes": "可作为无后端本地展示候选，不自动升级为完整应用",
+      "source": {
+        "project": "Mini Program Factory 页面模板",
+        "evidenceDateAndVersion": "公开启动候选验证"
+      },
+      "implementation": {
+        "kind": "page-template",
+        "paths": [
+          "page-templates/startup/index.js",
+          "page-templates/startup/index.json",
+          "page-templates/startup/index.wxml",
+          "page-templates/startup/index.wxss"
+        ],
+        "capabilities": [
+          "页面模板源码（A 阶段）"
+        ],
+        "missing": [
+          "仅当前静态/Node 本地展示范围；宿主渲染未验"
+        ],
+        "evidenceScopes": [
+          {
+            "kind": "page",
+            "id": "page-template:startup"
+          }
+        ]
+      },
+      "dependencies": {
+        "runtime": [],
+        "generation": [],
+        "test": [],
+        "notes": [
+          "本地展示依赖初始化复制的基础 tokens。"
+        ]
+      },
+      "compatibility": {
+        "observed": [
+          "原生小程序页面四件套"
+        ],
+        "unverifiedDeclarations": [
+          "微信宿主渲染/路由/组件行为未验"
+        ],
+        "targetSupport": [
+          "原生微信小程序"
+        ]
+      },
+      "evidence": [
+        {
+          "level": "static",
+          "status": "passed",
+          "scope": {
+            "kind": "page",
+            "id": "page-template:startup"
+          },
+          "pointers": [
+            {
+              "kind": "acceptance-report",
+              "path": "docs/startup-verification.md"
+            }
+          ],
+          "notes": [
+            "公开启动候选验证；范围见验证报告。"
+          ]
+        },
+        {
+          "level": "node",
+          "status": "passed",
+          "scope": {
+            "kind": "page",
+            "id": "page-template:startup"
+          },
+          "pointers": [
+            {
+              "kind": "acceptance-report",
+              "path": "docs/startup-verification.md"
+            }
+          ],
+          "notes": [
+            "公开启动候选验证；范围见验证报告。"
+          ]
+        },
+        {
+          "level": "simulator",
+          "status": "not-run",
+          "scope": {
+            "kind": "page",
+            "id": "page-template:startup"
+          },
+          "pointers": [],
+          "notes": [
+            "未执行；不是通过或失败"
+          ]
+        },
+        {
+          "level": "devtools",
+          "status": "not-run",
+          "scope": {
+            "kind": "page",
+            "id": "page-template:startup"
+          },
+          "pointers": [],
+          "notes": [
+            "未执行；不是通过或失败"
+          ]
+        },
+        {
+          "level": "device",
+          "status": "not-run",
+          "scope": {
+            "kind": "page",
+            "id": "page-template:startup"
+          },
+          "pointers": [],
+          "notes": [
+            "未执行；不是通过或失败"
+          ]
+        }
+      ],
+      "license": {
+        "status": "unknown",
+        "notes": [
+          "候选采用根项目 MIT 许可证。资源的独立再分发证据在目录中保留待核状态。"
+        ],
+        "evidencePointers": []
+      },
+      "migrationNotes": [
+        "公开启动版 A 阶段。"
+      ],
+      "verificationRequirements": {
+        "host": "page",
+        "service": "not-required"
+      }
+    }
+  ]
+}

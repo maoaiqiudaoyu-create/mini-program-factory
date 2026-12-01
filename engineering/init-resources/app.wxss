@@ -1,0 +1,7 @@
+@import "./styles/tokens.wxss";
+
+page {
+  background: var(--surface-2);
+  color: var(--text-1);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}

@@ -1,0 +1,33 @@
+.startup {
+  min-height: 100vh;
+  padding: var(--space-6, 48rpx) var(--space-5, 24rpx);
+  box-sizing: border-box;
+}
+
+.startup__title {
+  font-size: var(--fs-h1, 44rpx);
+  font-weight: 800;
+  color: var(--text-1, #1F1F21);
+}
+
+.startup__subtitle,
+.startup__status {
+  margin-top: var(--space-3, 12rpx);
+  font-size: var(--fs-body, 28rpx);
+  color: var(--text-2, #6B6B70);
+}
+
+.startup__item {
+  margin-top: var(--space-5, 24rpx);
+  padding: var(--space-5, 24rpx);
+  border-radius: var(--radius-lg, 24rpx);
+  background: var(--surface, #FFFFFF);
+  font-size: var(--fs-body, 28rpx);
+}
+
+.startup__button {
+  margin-top: var(--space-6, 48rpx);
+  color: var(--text-inverse, #FFFFFF);
+  background: var(--brand, #C89B7B);
+  font-size: var(--fs-body, 28rpx);
+}

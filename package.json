@@ -1,0 +1,15 @@
+{
+  "name": "mini-program-factory",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "check": "node engineering/scripts/check-resource-catalog.js && node engineering/scripts/check-integrity.js",
+    "test": "node --test tests/startup.test.js",
+    "verify": "npm run check && npm test",
+    "preflight": "node skill/miniprogram-factory/scripts/preflight.js"
+  },
+  "engines": {
+    "node": "^22 || ^24"
+  }
+}

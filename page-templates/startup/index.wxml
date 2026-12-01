@@ -1,0 +1,7 @@
+<view class="startup">
+  <view class="startup__title">{{title}}</view>
+  <view class="startup__subtitle">{{subtitle}}</view>
+  <view class="startup__status">{{ready ? '本地页面已就绪' : '正在准备'}}</view>
+  <view wx:for="{{items}}" wx:key="id" class="startup__item">{{item.text}}</view>
+  <button class="startup__button" bindtap="onDemoTap" aria-label="本地演示点击">本地演示点击 {{taps}}</button>
+</view>

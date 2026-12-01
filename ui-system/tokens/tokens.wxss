@@ -1,0 +1,144 @@
+/* ============================================================
+   Mini Program Factory · 中性骨架令牌（v1.0.0，2026-11-10）
+   规则：
+   1. 本文件跨项目不变，禁止在项目里改值；项目只改 brand.wxss 品牌层。
+   2. 组件内所有视觉值必须 var(--token, 回退值) 双写回退；
+      字面色值只允许出现在本文件与品牌层文件。
+   3. 单位轨道：小程序 rpx；Web 端按 1rpx≈0.5px 换算后再用。
+   4. 与代码不一致时以代码为准（规范文档条款）。
+   ============================================================ */
+page,
+.mpf-theme {
+  /* ---------- 表面族（中性；品牌氛围由品牌层叠加） ---------- */
+  --surface: #FFFFFF;
+  --surface-2: #F7F7F8;
+  --surface-3: #F1F1F2;
+  --surface-inverse: #2F2F31;
+
+  /* ---------- 文本（3 级；--text-3 禁止用于正文） ---------- */
+  --text-1: #1F1F21;
+  --text-2: #6B6B70;
+  --text-3: #A6A6AC;
+  --text-inverse: #FFFFFF;
+
+  /* ---------- 线 / 遮罩 ---------- */
+  --line: #ECECEE;
+  --line-strong: #DCDCE0;
+  --mask: rgba(20, 20, 22, 0.45);
+
+  /* ---------- 功能色（语义，不是品牌色） ---------- */
+  --success: #3E9B63;
+  --success-deep: #2F7A4C;
+  --success-soft: rgba(62, 155, 99, 0.12);
+  --warning: #C98A1B;
+  --warning-deep: #9C6A12;
+  --warning-soft: rgba(201, 138, 27, 0.14);
+  --danger: #E05252;
+  --danger-deep: #B93B3B;
+  --danger-soft: rgba(224, 82, 82, 0.12);
+
+  /* ---------- 字阶（9 档；正文下限 28rpx；display 仅限大数字展示） ---------- */
+  --fs-xs: 20rpx;
+  --fs-sub: 24rpx;
+  --fs-body: 28rpx;
+  --fs-h4: 30rpx;
+  --fs-h3: 34rpx;
+  --fs-h2: 40rpx;
+  --fs-h1: 48rpx;
+  --fs-price: 44rpx;
+  --fs-display: 120rpx;
+
+  /* ---------- 间距（8 阶） ---------- */
+  --space-1: 4rpx;
+  --space-2: 8rpx;
+  --space-3: 12rpx;
+  --space-4: 16rpx;
+  --space-5: 24rpx;
+  --space-6: 32rpx;
+  --space-7: 48rpx;
+
+  /* ---------- 圆角 ---------- */
+  --radius-sm: 8rpx;
+  --radius-md: 16rpx;
+  --radius-lg: 24rpx;
+  --radius-xl: 32rpx;
+  --radius-pill: 999rpx;
+
+  /* ---------- 阴影（中性，不随品牌偏色） ---------- */
+  --shadow-1: 0 4rpx 16rpx rgba(20, 20, 22, 0.06);
+  --shadow-2: 0 12rpx 32rpx rgba(20, 20, 22, 0.10);
+  --shadow-3: 0 20rpx 48rpx rgba(20, 20, 22, 0.16);
+
+  /* ---------- 动效时长（三档） ---------- */
+  --anim-fast: 150ms;
+  --anim-base: 250ms;
+  --anim-emphasis: 800ms;
+
+  /* ---------- 缓动 ---------- */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in: cubic-bezier(0.55, 0, 1, 0.45);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* ---------- 按压反馈四档（可点元素必须选其一，禁止无反馈） ---------- */
+  --press-scale-lg: 0.98;   /* 大面积卡片 */
+  --press-scale: 0.95;      /* 按钮 */
+  --press-scale-strong: 0.88; /* 强操作（加购/步进） */
+  --press-opacity: 0.65;    /* 次级点击区 */
+
+  /* ---------- 层级（全厂统一，弹层不得自造 z-index） ---------- */
+  --z-content: 0;
+  --z-sticky: 10;
+  --z-mask: 100;
+  --z-panel: 110;
+  --z-feedback: 120;
+
+  /* ---------- 安全区 ---------- */
+  --safe-bottom: env(safe-area-inset-bottom);
+
+  /* ---------- 玻璃（可选增强；不支持时组件回退实色，不影响功能） ---------- */
+  --glass-bg: rgba(255, 255, 255, 0.72);
+  --glass-border: rgba(255, 255, 255, 0.65);
+  --glass-shadow: 0 12rpx 40rpx rgba(20, 20, 22, 0.16);
+
+  /* ---------- 反馈层（toast 深底 / 加载轨道） ---------- */
+  --feedback-bg: rgba(20, 20, 22, 0.88);
+  --spinner-track: rgba(255, 255, 255, 0.4);
+
+  /* ---------- 基础排版 ---------- */
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+  color: var(--text-1, #1F1F21);
+  background: var(--surface-2, #F7F7F8);
+  font-size: var(--fs-body, 28rpx);
+  line-height: 1.6;
+}
+
+/* 触控目标工具类：44px≈88rpx */
+.mpf-touch-44 {
+  min-width: 88rpx;
+  min-height: 88rpx;
+}
+
+/* 安全区工具类四件套 */
+.mpf-safe-bottom {
+  padding-bottom: var(--safe-bottom, env(safe-area-inset-bottom));
+}
+
+.mpf-safe-bottom-space {
+  height: var(--safe-bottom, env(safe-area-inset-bottom));
+}
+
+.mpf-above-tabbar {
+  padding-bottom: calc(104rpx + var(--safe-bottom, env(safe-area-inset-bottom)));
+}
+
+.mpf-fixed-bottom {
+  bottom: calc(var(--safe-bottom, env(safe-area-inset-bottom)));
+}
+
+/* 降动效（媒体查询是第二道保险；第一道是 motion.js 的三档开关） */
+@media (prefers-reduced-motion: reduce) {
+  .mpf-anim {
+    animation-duration: 1ms !important;
+    transition-duration: 1ms !important;
+  }
+}

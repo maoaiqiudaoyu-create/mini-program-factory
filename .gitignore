@@ -1,0 +1,15 @@
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.log
+project.private.config.json
+output/
+dist/
+reports/
+.import/
+.mimosa/
+.workbuddy/
+.DS_Store
+Thumbs.db
